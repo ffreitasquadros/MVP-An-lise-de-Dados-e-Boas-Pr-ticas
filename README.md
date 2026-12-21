@@ -29,7 +29,7 @@ Descrever a evolução da produção, do consumo interno e da exportação de ca
 - Comparação entre o início e o fim do período com médias de 3 anos (1990–1992 e 2016–2018).
 - Visualizações para cada pergunta e interpretação dos resultados.
 
-## ## Principais resultados
+## Principais resultados
 
 Comparação entre as médias de 1990–1992 e 2016–2018:
 
