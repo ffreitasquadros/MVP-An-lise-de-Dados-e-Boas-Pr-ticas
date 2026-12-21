@@ -57,9 +57,14 @@ A análise é descritiva: identifica padrões e relações entre as variáveis, 
 
 ## Como executar
 
-Abra o notebook no Google Colab e execute todas as células. Os dados são lidos diretamente deste repositório.
+O notebook pode ser acessado de duas formas:
 
-Google Colab: https://colab.research.google.com/drive/1z5p4xyWFOwaOAdLGU1U88REh4AQ2iFY4?usp=sharing
+1. **Pelo Google Colab:** abra o link abaixo e execute todas as células (**Ambiente de execução → Executar tudo**).
+   https://colab.research.google.com/drive/1z5p4xyWFOwaOAdLGU1U88REh4AQ2iFY4?usp=sharing
+
+2. **Pelo GitHub:** o notebook foi publicado neste repositório pela opção do próprio Colab **"Arquivo → Salvar uma cópia no GitHub"**, com a opção **"Incluir um link para o Colab"** marcada. Assim, ao abrir o notebook no GitHub, basta clicar no botão **"Open in Colab"**, no topo do arquivo, para executá-lo.
+
+Nos dois casos, os dados são lidos diretamente deste repositório pelos links *raw* do GitHub, sem necessidade de download.
 
 ## Fonte dos dados
 
