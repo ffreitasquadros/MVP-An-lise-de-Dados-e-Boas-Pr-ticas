@@ -55,6 +55,10 @@ A análise é descritiva: identifica padrões e relações entre as variáveis, 
 - `Coffee_export.csv`: exportação de café por país.
 - `README.md`: descrição do projeto.
 
+##  Observação sobre o notebook
+
+Este MVP também foi desenvolvido como um exercício de aprendizado, por se tratar do meu primeiro projeto de análise de dados dessa natureza. Por esse motivo, o notebook apresenta comentários detalhados no código e explicações ao longo das etapas, elaborados principalmente para registrar o processo, organizar o raciocínio e facilitar minha própria compreensão de cada procedimento realizado. Durante o desenvolvimento, alguns trechos foram reescritos e revisados diversas vezes, o que pode resultar em certa repetição de informações. Optei por manter esse nível de detalhamento por considerar importante documentar cada etapa para meu próprio acompanhamento, tornando o processo de análise mais transparente e facilitando sua retomada e compreensão.
+
 ## Como executar
 
 O notebook pode ser acessado de duas formas:
