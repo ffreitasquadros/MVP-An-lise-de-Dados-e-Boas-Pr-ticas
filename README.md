@@ -1,5 +1,11 @@
 # MVP: Análise sobre consumo interno, produtores e exportações do café (1990–2018)
 
+## Informações acadêmicas
+- **Fernanda de Freitas Quadros**
+- **Instituição:** PUC-Rio
+- **Disciplina:** Análise de Dados e Boas Práticas
+- **Data:** 20/12/2026
+
 Este repositório contém o MVP da disciplina **Análise de Dados e Boas Práticas**, com uma análise exploratória da produção, do consumo interno e da exportação de café nos 55 países produtores da International Coffee Organization (ICO).
 
 📓 **[Acesse o notebook](<Análise_sobre_consumo_interno,_produtores_e_exportações,_do_café_durante_o_período_de_1990_a_2018.ipynb>)**
@@ -23,17 +29,24 @@ Descrever a evolução da produção, do consumo interno e da exportação de ca
 - Comparação entre o início e o fim do período com médias de 3 anos (1990–1992 e 2016–2018).
 - Visualizações para cada pergunta e interpretação dos resultados.
 
-## Principais resultados
+## ## Principais resultados
+
+Comparação entre as médias de 1990–1992 e 2016–2018:
+
+| Indicador | Variação |
+|---|---|
+| Produção dos 55 países | +70,1% |
+| Consumo interno dos 55 países | +144,3% |
+| Exportação dos 55 países | +56,4% |
 
 | Indicador | 1990–92 | 2016–18 | Variação |
 |---|---|---|---|
-| Produção dos 55 países (mil t) | 5.860 | 9.969 | +70,1% |
-| Consumo interno dos 55 países (mil t) | 1.214 | 2.965 | +144,3% |
-| Exportação dos 55 países (mil t) | 4.698 | 7.349 | +56,4% |
-| Participação de Brasil e Vietnã na produção | 32,2% | 53,4% | +21,2 p.p. |
-| Participação de Brasil e Vietnã na exportação | 26,0% | 50,9% | +24,9 p.p. |
+| Participação do Brasil e do Vietnã na produção | 32,2% | 53,4% | +21,2 p.p. |
+| Participação do Brasil e do Vietnã na exportação | 26,0% | 50,9% | +24,9 p.p. |
 | Brasil: consumo interno / produção | 28,7% | 37,5% | +8,8 p.p. |
 | Brasil: exportação / produção | 63,8% | 57,7% | −6,1 p.p. |
+
+*p.p. = pontos percentuais (diferença entre duas porcentagens).*
 
 O consumo interno foi a medida que mais cresceu em termos percentuais, e a produção e a exportação ficaram mais concentradas no Brasil e no Vietnã. No Brasil, o consumo interno cresceu mais rápido que a produção, o que reduziu a participação da exportação, embora o volume exportado tenha aumentado.
 
@@ -70,19 +83,12 @@ O notebook pode ser acessado de duas formas:
 
 Nas duas formas, os dados são lidos diretamente deste repositório pelos links *raw* do GitHub, sem necessidade de download.
 
-## Fonte dos dados
+## Referências
 
-Dados da International Coffee Organization (ICO), obtidos pelo *Coffee dataset* do Kaggle: https://www.kaggle.com/datasets/michals22/coffee-dataset
+- INTERNATIONAL COFFEE ORGANIZATION (ICO). Historical data on the global coffee trade — 1990 onwards. Disponível em: https://www.ico.org/new_historical.asp.
+- MICHALS22. Coffee dataset. Kaggle. Disponível em: https://www.kaggle.com/datasets/michals22/coffee-dataset.
+- PANDAS DEVELOPMENT TEAM. pandas documentation (funções melt e merge). Disponível em: https://pandas.pydata.org/docs/.
+- PANDAS DEVELOPMENT TEAM. Cookbook. In: pandas documentation (versão 3.1.2). - Disponível em: https://pandas.pydata.org/pandas-docs/stable/user_guide/cookbook.html#cookbook.
+- MATPLOTLIB DEVELOPMENT TEAM. Matplotlib documentation. Disponível em: https://matplotlib.org/stable/.
 
-Licença: CC0 1.0 – Domínio Público.
-
-## Autora
-
-**Fernanda de Freitas Quadros**
-
-## Informações acadêmicas
-
-- **Instituição:** PUC-Rio
-- **Disciplina:** Análise de Dados e Boas Práticas
-- **Data:** 20/12/2026
-- **Versão:** 1
+## Licença: CC0 1.0 – Domínio Público.
