@@ -48,7 +48,7 @@ Comparação entre as médias de 1990–1992 e 2016–2018:
 
 *p.p. = pontos percentuais (diferença entre duas porcentagens).*
 
-O consumo interno foi a medida que mais cresceu em termos percentuais, e a produção e a exportação ficaram mais concentradas no Brasil e no Vietnã. No Brasil, o consumo interno cresceu mais rápido que a produção, o que reduziu a participação da exportação, embora o volume exportado tenha aumentado.
+O consumo interno foi a medida que mais cresceu em termos percentuais, enquanto a produção e a exportação ficaram mais concentradas no Brasil e no Vietnã. No Brasil, o consumo interno cresceu mais rápido que a produção. Com isso, a exportação passou a representar uma parte menor do café produzido no país, embora o volume exportado tenha aumentado.
 
 A análise é descritiva: identifica padrões e relações entre as variáveis, mas não estabelece causalidade.
 
@@ -91,4 +91,4 @@ Nas duas formas, os dados são lidos diretamente deste repositório pelos links 
 - PANDAS DEVELOPMENT TEAM. Cookbook. In: pandas documentation (versão 3.1.2). - Disponível em: https://pandas.pydata.org/pandas-docs/stable/user_guide/cookbook.html#cookbook.
 - MATPLOTLIB DEVELOPMENT TEAM. Matplotlib documentation. Disponível em: https://matplotlib.org/stable/.
 
-## Licença: CC0 1.0 – Domínio Público.
+                                                                                                                                Licença: CC0 1.0 – Domínio Público
