@@ -59,12 +59,12 @@ A análise é descritiva: identifica padrões e relações entre as variáveis, 
 
 O notebook pode ser acessado de duas formas:
 
-1. **Pelo Google Colab:** abra o link abaixo e execute todas as células (**Ambiente de execução → Executar tudo**).
+1. **Pelo GitHub (recomendado):** o notebook foi publicado neste repositório pela opção do próprio Colab **"Arquivo → Salvar uma cópia no GitHub"**, com a opção **"Incluir um link para o Colab"** marcada. Ao abrir o notebook no GitHub, basta clicar no botão **"Open in Colab"**, no topo do arquivo. Por esse caminho, o notebook abre e todas as células podem ser executadas de uma vez (**Ambiente de execução → Executar tudo**).
+
+2. **Pelo link direto do Google Colab:** por essa opção, executar todas as células de uma vez pode apresentar erro, como comentado no encontro do dia 16/11/2026 e relatado por alguns alunos no Discord. Nesse caso, basta executar as células uma a uma, na ordem em que aparecem (**Shift + Enter**), e o problema não ocorre.
    https://colab.research.google.com/drive/1z5p4xyWFOwaOAdLGU1U88REh4AQ2iFY4?usp=sharing
 
-2. **Pelo GitHub:** o notebook foi publicado neste repositório pela opção do próprio Colab **"Arquivo → Salvar uma cópia no GitHub"**, com a opção **"Incluir um link para o Colab"** marcada. Assim, ao abrir o notebook no GitHub, basta clicar no botão **"Open in Colab"**, no topo do arquivo, para executá-lo.
-
-Nos dois casos, os dados são lidos diretamente deste repositório pelos links *raw* do GitHub, sem necessidade de download.
+Nas duas formas, os dados são lidos diretamente deste repositório pelos links *raw* do GitHub, sem necessidade de download.
 
 ## Fonte dos dados
 
